@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - VFT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar main-container">
+            <a href="index.html" class="nav-logo">VFT</a>  <!-- <img src="images/logo.png"> -->
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+
+    <main class="login-layout">
+        
+        <div class="dashboard-card login-card">
+            <h2 class="login-title">Welcome Back</h2>
+            
+            <form id="login-form" class="main-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" required placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required placeholder="Password">
+                </div>
+                
+                <button type="submit" class="button btn-full-width">Log In</button>
+                
+                <button type="button" id="btn-signup" class="button btn-full-width btn-secondary">Create Account</button>
+            </form>
+            
+            <p id="login-message" class="login-message"></p>
+        </div>
+
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script> <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+
+    <script>
+        // PASTE YOUR FIREBASE CONFIG HERE (Copy from contact.html)
+        const firebaseConfig = {
+            apiKey:"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            authDomain:"visual-finance-tracker.firebaseapp.com",
+            projectId: "visual-finance-tracker",
+            storageBucket: "visual-finance-tracker.firebasestorage.app",
+            messagingSenderId: "XXXXXXXXXXXXXXXXXXX",
+            appId: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        };
+
+        const app = firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth(); // adding auth
+        const db = firebase.firestore(app);
+    </script>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

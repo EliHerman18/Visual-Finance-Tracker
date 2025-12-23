@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - VFT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="circle-container">
+        <div class="circle">
+            <button id="close">
+                <i class="fas fa-times"></i>
+            </button>
+            <button id="open">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+    <div class="container">
+    <header class="header">
+        <nav class="navbar main-container">
+            <a href="index.html" class="nav-logo">VFT</a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link active">Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link button" id="logout-btn">Log Out</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-simple">
+            <div class="main-container">
+                <h2>Welcome, <span id="user-display-email" style="color: var(--primary-color);">User</span>!</h2>
+                <p>Here is the status of your financial goals.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-layout main-container">
+            
+            <div class="dashboard-main">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3>Add a New Transactions</h3>
+                     <button id="add-transaction-btn" class="button" style="padding: 8px 15px; font-size: 0.9rem;">+ Add New</button>
+                </div>
+                <div class="dashboard-card scroll-card from-left" id="goal-comparison">
+                    <h3>Goals</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Target Date</th>
+                                <th>Goal Name</th>
+                                <th>Target Amount</th>
+                                <th>Amount Saved</th>
+                                <th>% Complete</th>
+                                <th><!--leave blank --> </th> 
+                            </tr>
+                        </thead>
+                        <tbody id="transaction-table-body">
+                            <tr>
+                                <td>Trip to Japan</td>
+                                <td>$5,000.00</td>
+                                <td>$2,500.00</td>
+                                <td>50%</td>
+                                <td>08/01/2026</td>
+                            </tr>
+                            <tr>
+                                <td>New Laptop</td>
+                                <td>$1,500.00</td>
+                                <td>$1,450.00</td>
+                                <td>97%</td>
+                                <td>12/15/2025</td>
+                            </tr>
+                            <tr>
+                                <td>Emergency Fund</td>
+                                <td>$10,000.00</td>
+                                <td>$3,000.00</td>
+                                <td>30%</td>
+                                <td>01/01/2027</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="dashboard-card scroll-card from-left" id="recent-transactions">
+                    <h3>Recent Transactions (for "Trip to Japan")</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Source</th>
+                                <th>Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>11/01/2025</td>
+                                <td>Paycheck Transfer</td>
+                                <td>Bank Transfer</td>
+                                <td class="amount-positive">+$250.00</td>
+                            </tr>
+                            <tr>
+                                <td>10/28/2025</td>
+                                <td>Sold Old Textbook</td>
+                                <td>Cash</td>
+                                <td class="amount-positive">+$45.00</td>
+                            </tr>
+                            <tr>
+                                <td>10/15/2025</td>
+                                <td>Paycheck Transfer</td>
+                                <td>Bank Transfer</td>
+                                <td class="amount-positive">+$250.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="dashboard-card scroll-card from-left" id="monthly-summary">
+                    <h3>Monthly Savings Summary</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Month</th>
+                                <th>Total Saved</th>
+                                <th>Goals Contributed To</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>November 2025</td>
+                                <td>$250.00</td>
+                                <td>1</td>
+                            </tr>
+                            <tr>
+                                <td>October 2025</td>
+                                <td>$545.00</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <td>September 2025</td>
+                                <td>$500.00</td>
+                                <td>2</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+            
+            <aside class="dashboard-sidebar">
+
+                <div class="dashboard-card scroll-card from-right" id="quick-actions">
+                    <h3>Quick Actions</h3>
+                    <ul class="sidebar-list">
+                        <li><a href="#">Add New Goal</a></li>
+                        <li><a href="#">Log a Transaction</a></li>
+                        <li><a href="#">View Reports</a></li>
+                        <li><a href="#">Update Profile</a></li>
+                    </ul>
+                </div>
+
+                <div class="dashboard-card scroll-card from-right" id="goal-milestones">
+                    <h3>Next Milestones</h3>
+                    <ol class="sidebar-list numbered">
+                        <li>Reach $1,500 for "New Laptop"</li>
+                        <li>Reach 50% for "Trip to Japan"</li>
+                        <li>Reach $3,500 for "Emergency Fund"</li>
+                    </ol>
+                </div>
+            </aside>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="main-container footer-content">
+            <div class="footer-logo">VFT</div>
+            <p>&copy; 2025 Visual Finance Tracker. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+    </footer>
+    </div>
+    <nav class="rotating-nav">
+        <ul>
+            <li><i class="fas fa-home"></i><a href="index.html"> Home</a></li>
+            <li><i class="fas fa-user-alt"></i><a href="dashboard.html"> Dashboard</a></li>
+            <li><i class="fas fa-envelope"></i><a href="contact.html"> Contact</a></li>
+        </ul>
+    </nav>
+    <div id="transaction-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <h2>Add Transaction</h2>
+
+            <form id="transaction-form" class="main-form">
+                <div class="form-group">
+                    <label>Goal Name</label>
+                    <input type="text" id="trans-desc" required placeholder="e.g. New Computer">
+                </div>
+
+                <div class="form-group">
+                    <label>Target Amount ($)</label>
+                    <input type="number" id="trans-amount" required placeholder="50.00">
+                </div>
+
+                <div class="form-group">
+                    <label>Amount Saved ($)</label>
+                    <input type="number" id="trans-saved" placeholder="0.00">
+                </div>
+
+                <div class="form-group">
+                    <label>End Goal Date</label>
+                    <input type="date" id="trans-date" required>
+                </div>
+
+                <div class="modal-btn-group">
+    
+                    <button type="submit" class="button btn-save">Save</button>
+    
+                    <button type="button" id="btn-delete-trans" class="button btn-delete">
+                            Delete
+                    </button>
+
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+
+    <script>
+        //  FIREBASE CONFIG OBJECT 
+        const firebaseConfig = {
+            apiKey:"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            authDomain:"visual-finance-tracker.firebaseapp.com",
+            projectId: "visual-finance-tracker",
+            storageBucket: "visual-finance-tracker.firebasestorage.app",
+            messagingSenderId: "XXXXXXXXXXXXXXXX",
+            appId: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        };
+
+        // Initialize Firebase
+        const app = firebase.initializeApp(firebaseConfig);
+
+        const auth = firebase.auth();
+        
+        // Get a reference to the Firestore database
+        const db = firebase.firestore(app);
+    </script>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

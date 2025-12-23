@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VFT - Visual Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="circle-container">
+        <div class="circle">
+            <button id="close">
+                <i class="fas fa-times"></i> &times; </button>
+            <button id="open">
+                <i class="fas fa-bars"></i> &#9776; </button>
+        </div>
+    </div>
+
+    <div class="container" id="main-content">
+
+    <header class="header">
+        <nav class="navbar main-container">
+            <a href="index.html" class="nav-logo">VFT</a>  <!-- <img src="images/logo.png"> -->
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link button">Login</a>
+                    
+                </li>
+            </ul>
+        </nav>
+    </header>
+<!-- -->
+    <main>
+        <section class="hero">
+            <div class="hero-content main-container">
+                <div class="hero-text">
+                    <h1 class="hero-title"><!-- (will say) Stop Guessing. Start Visualizing.--><span id="text-writer"></span></h1>
+                    <p class="hero-subtitle">
+                        <span id="text-writer2"></span><!--VFT helps you reach your financial goals by turning 
+                        your saving habits into simple, beautiful charts.-->
+                    </p>
+                    <a href="login.html" class="button hero-button ripple">Sign Up for Free</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-dashboard.png" alt="Preview of the VFT dashboard">
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="main-container">
+                <h2 class="section-title">All Your Goals in One Place</h2>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <img src="images/icon-tracking.jpg" alt="An icon for simple tracking" class="feature-icon">
+                        <h3>Simple Tracking</h3>
+                        <p>No need to link bank accounts. Just log your progress on your terms.</p>
+                    </div>
+                    <div class="feature-card">
+                        <img src="images/icon-visuals.jpg" alt="An icon for powerful visuals" class="feature-icon">
+                        <h3>Powerful Visuals</h3>
+                        <p>See your progress with dynamic, easy-to-understand charts and graphs.</p>
+                    </div>
+                    <div class="feature-card">
+                        <img src="images/icon-motivated.jpg" alt="An icon for motivation" class="feature-icon">
+                        <h3>Stay Motivated</h3>
+                        <p>Get automated pace reminders to help you stay on track for your deadlines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="how-it-works">
+            <div class="main-container how-it-works-content">
+                <div class="how-it-works-text">
+                     <h2 class="section-title">How It Works</h2>
+                     
+                     <ol class="how-it-works-list">
+                         <li>
+                             <span>01</span>
+                             <div>
+                                 <h3>Create a Goal</h3>
+                                 <p>Define your target amount and deadline, like "Trip to Japan by August."</p>
+                             </div>
+                         </li>
+                         <li>
+                             <span>02</span>
+                             <div>
+                                 <h3>Add Your Contributions</h3>
+                                 <p>Log your savings as you go, e.g., "Saved $50 from paycheck."</p>
+                             </div>
+                         </li>
+                         <li>
+                             <span>03</span>
+                             <div>
+                                 <h3>Watch Your Progress Grow</h3>
+                                 <p>Our dashboard visualizes your journey and keeps you motivated!</p>
+                             </div>
+                         </li>
+                     </ol>
+                </div>
+                <div class="how-it-works-image">
+                    <img src="images/how-it-works.jpg">
+                </div>
+            </div>
+        </section>
+
+        <section id="sign-up" class="cta">
+            <div class="main-container cta-content">
+                <h2>Get Started in 30 Seconds<br>It's Free.</h2>
+                
+                    <a href="login.html" class="button">Sign Up Now</a>
+            
+            </div>
+        </section>
+
+        <section class="stats-container">
+            
+            <div class="counter-container">
+                <i class="fas fa-users fa-3x"></i>
+                <div class="counter" data-target="12000">0</div>
+                <span>Active Users</span>
+            </div>
+
+            <div class="counter-container">
+                <i class="fas fa-bullseye fa-3x"></i>
+                <div class="counter" data-target="38000">0</div>
+                <span>Goals Completed</span>
+            </div>
+
+            <div class="counter-container">
+                <i class="fas fa-wallet fa-3x"></i>
+                <div class="counter" data-target="425000">0</div>
+                <span>Transactions Logged</span>
+            </div>
+
+        </section>
+    
+    </main>
+
+    <footer class="footer">
+        <div class="main-container footer-content">
+            <div class="footer-logo">VFT</div>
+            <p>&copy; 2025 Visual Finance Tracker. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+    </footer>
+    </div> <nav class="rotating-nav">
+        <ul>
+            <li><i class="fas fa-home"></i><a href="index.html"> Home</a></li>
+            <li><i class="fas fa-user-alt"></i><a href="dashboard.html"> Dashboard</a></li>
+            <li><i class="fas fa-envelope"></i><a href="contact.html"> Contact</a></li>
+        </ul>
+    </nav>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+
+    <script>
+        //  FIREBASE CONFIG OBJECT 
+        const firebaseConfig = {
+            apiKey:"XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            authDomain:"visual-finance-tracker.firebaseapp.com",
+            projectId: "visual-finance-tracker",
+            storageBucket: "visual-finance-tracker.firebasestorage.app",
+            messagingSenderId: "XXXXXXXXXXXXX",
+            appId: "XXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        };
+
+        // Initialize Firebase
+        const app = firebase.initializeApp(firebaseConfig);
+
+        const auth = firebase.auth();
+        
+        // Get a reference to the Firestore database
+        const db = firebase.firestore(app);
+    </script>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
